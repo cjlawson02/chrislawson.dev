@@ -16,7 +16,7 @@
 		"validate": "npm run check && npm run lint && npm run format:check"
 	},
 	"dependencies": {
-		"@astrojs/cloudflare": "^14.3.1",
+		"@astrojs/cloudflare": "^15.0.0",
 		"@astrojs/rss": "^4.0.19",
 		"@astrojs/sitemap": "^3.7.4",
 		"astro": "^7.3.2",
